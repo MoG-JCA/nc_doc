@@ -1,0 +1,5 @@
+{
+  "name": "Delivery Delay Explanation Generator",
+  "description": "An application to generate, preview, and download internal documents explaining reasons for delivery delays. Users can input details about an order and generate a formatted document for preview, Word download, or printing.",
+  "requestFramePermissions": []
+}
